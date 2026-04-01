@@ -1,0 +1,35 @@
+# =============================================================================
+# RADO Cone Detection Pipeline — Requirements
+# SPROS International Rover Challenge (IRC) 2026
+# =============================================================================
+# Install with:  pip install -r requirements.txt
+#
+# For ROS2 dependencies (rclpy, cv_bridge, sensor_msgs) source your workspace:
+#   source /opt/ros/humble/setup.bash
+# =============================================================================
+
+# ── Core Vision & ML ─────────────────────────────────────────────────────────
+ultralytics>=8.0.200        # YOLOv8 training, validation, and ONNX export
+torch>=2.0.0                # PyTorch backend for training
+torchvision>=0.15.0
+
+opencv-python>=4.8.0        # Image processing, HSV transforms, annotation
+numpy>=1.24.0               # Array operations
+
+# ── OpenVINO (CPU inference on Intel NUC) ────────────────────────────────────
+openvino>=2023.3.0          # OpenVINO runtime for IR model inference
+openvino-dev>=2023.3.0      # Model Optimizer and benchmark tools
+nncf>=2.7.0                 # Neural Network Compression Framework (INT8 quant)
+
+# ── Data & Config ────────────────────────────────────────────────────────────
+PyYAML>=6.0                 # YAML parsing for data.yaml and configs
+
+# ── Notebooks (optional — for dataset_analysis.ipynb) ────────────────────────
+jupyter>=1.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+tqdm>=4.65.0                # Progress bars during dataset expansion
