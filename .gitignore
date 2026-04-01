@@ -1,0 +1,14 @@
+datasets/
+data/
+*.pt
+*.onnx
+*.engine
+*.pth
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+env/
+*.bag
+logs/
